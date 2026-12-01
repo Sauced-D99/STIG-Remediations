@@ -13,7 +13,7 @@ PowerShell scripts that fix DISA Windows 11 STIG (v2r11) findings from a Tenable
 | STIG-ID | Description | Script | Status |
 |---|---|---|---|
 | WN11-AU-000500 | Application event log size ≥ 32768 KB | [Script](WN11-AU-000500.ps1) | ✅ Fixed |
-| WN11-AU-000505 | Security event log size ≥ 1024000 KB | [Script](WN11-AU-000505.ps1) | ✅ Fixed |
+| WN11-AU-000505 | Security event log size ≥ 5120000 KB | [Script](WN11-AU-000505.ps1) | ✅ Fixed |
 | WN11-AU-000510 | System event log size ≥ 32768 KB | [Script](WN11-AU-000510.ps1) | ⏳ Pending |
 | WN11-CC-000005 | Disable camera access from the lock screen | [Script](WN11-CC-000005.ps1) | ⏳ Pending |
 | WN11-CC-000010 | Disable lock screen slide shows | [Script](WN11-CC-000010.ps1) | ⏳ Pending |
