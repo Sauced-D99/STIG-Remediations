@@ -19,7 +19,7 @@ PowerShell scripts that fix DISA Windows 11 STIG (v2r11) findings from a Tenable
 | WN11-CC-000010 | Disable lock screen slide shows | [Script](WN11-CC-000010.ps1) | ✅ Fixed |
 | WN11-CC-000038 | Disable WDigest authentication | [Script](WN11-CC-000038.ps1) | ✅ Fixed |
 | WN11-CC-000180 | Turn off Autoplay for non-volume devices | [Script](WN11-CC-000180.ps1) | ✅ Fixed |
-| WN11-CC-000315 | Disable "Always install with elevated privileges" | [Script](WN11-CC-000315.ps1) | ⏳ Pending |
+| WN11-CC-000315 | Disable "Always install with elevated privileges" | [Script](WN11-CC-000315.ps1) | ✅ Fixed |
 | WN11-CC-000330 | WinRM client must not use Basic auth | [Script](WN11-CC-000330.ps1) | ⏳ Pending |
 | WN11-CC-000345 | WinRM service must not use Basic auth | [Script](WN11-CC-000345.ps1) | ⏳ Pending |
 
