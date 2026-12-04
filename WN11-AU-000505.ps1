@@ -15,7 +15,7 @@
     Documentation   : https://stigaview.com/products/win11/v2r11/WN11-AU-000505/
 
 .TESTED ON
-    Date(s) Tested  : 
+    Date(s) Tested  : 2026-11-29
     Tested By       : Darius Fields
     Systems Tested  : Windows 11 (Azure VM)
     PowerShell Ver. : 5.1
