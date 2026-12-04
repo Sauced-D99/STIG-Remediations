@@ -31,6 +31,48 @@ Open PowerShell as Administrator and run:
 
 The script prints a PASS or FAIL message after it checks the new setting.
 
+## Evidence
+
+### WN11-AU-000500 – Application event log size
+**Before:** ![WN11-AU-000500 before](screenshots/WN11-AU-000500-before.png)
+**After:** ![WN11-AU-000500 after](screenshots/WN11-AU-000500-after.png)
+
+### WN11-AU-000505 – Security event log size
+**Before:** ![WN11-AU-000505 before](screenshots/WN11-AU-000505-before.png)
+**After:** ![WN11-AU-000505 after](screenshots/WN11-AU-000505-after.png)
+
+### WN11-AU-000510 – System event log size
+**Before:** ![WN11-AU-000510 before](screenshots/WN11-AU-000510-before.png)
+**After:** ![WN11-AU-000510 after](screenshots/WN11-AU-000510-after.png)
+
+### WN11-CC-000005 – Lock screen camera
+**Before:** ![WN11-CC-000005 before](screenshots/WN11-CC-000005-before.png)
+**After:** ![WN11-CC-000005 after](screenshots/WN11-CC-000005-after.png)
+
+### WN11-CC-000010 – Lock screen slide shows
+**Before:** ![WN11-CC-000010 before](screenshots/WN11-CC-000010-before.png)
+**After:** ![WN11-CC-000010 after](screenshots/WN11-CC-000010-after.png)
+
+### WN11-CC-000038 – WDigest authentication
+**Before:** ![WN11-CC-000038 before](screenshots/WN11-CC-000038-before.png)
+**After:** ![WN11-CC-000038 after](screenshots/WN11-CC-000038-after.png)
+
+### WN11-CC-000180 – Autoplay for non-volume devices
+**Before:** ![WN11-CC-000180 before](screenshots/WN11-CC-000180-before.png)
+**After:** ![WN11-CC-000180 after](screenshots/WN11-CC-000180-after.png)
+
+### WN11-CC-000315 – Always install with elevated privileges
+**Before:** ![WN11-CC-000315 before](screenshots/WN11-CC-000315-before.png)
+**After:** ![WN11-CC-000315 after](screenshots/WN11-CC-000315-after.png)
+
+### WN11-CC-000330 – WinRM client Basic auth
+**Before:** ![WN11-CC-000330 before](screenshots/WN11-CC-000330-before.png)
+**After:** ![WN11-CC-000330 after](screenshots/WN11-CC-000330-after.png)
+
+### WN11-CC-000345 – WinRM service Basic auth
+**Before:** ![WN11-CC-000345 before](screenshots/WN11-CC-000345-before.png)
+**After:** ![WN11-CC-000345 after](screenshots/WN11-CC-000345-after.png)
+
 ## Tools
 - Tenable Vulnerability Management (DISA Windows 11 STIG audit)
 - PowerShell 5.1
