@@ -15,10 +15,10 @@
     Documentation   : https://stigaview.com/products/win11/v2r7/WN11-AU-000500/
 
 .TESTED ON
-    Date(s) Tested  : 
-    Tested By       : 
-    Systems Tested  : 
-    PowerShell Ver. : 
+    Date(s) Tested  : 2026-11-27
+    Tested By       : Darius Fields
+    Systems Tested  : Windows 11 (Azure VM)
+    PowerShell Ver. : 5.1
 
 .USAGE
     Put any usage instructions here.
