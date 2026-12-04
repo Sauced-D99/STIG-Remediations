@@ -4,7 +4,7 @@
 
 .NOTES
     Author          : Darius Fields
-    LinkedIn        : www.linkedin.com/in/darius-f-3a18a8221
+    LinkedIn        : https://www.linkedin.com/in/darius-f-3a18a8221
     GitHub          : https://github.com/Sauced-D99
     Date Created    : 2026-11-29
     Last Modified   : 2026-11-29
